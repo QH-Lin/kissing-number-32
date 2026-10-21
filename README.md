@@ -4,6 +4,8 @@
 
 Qihong Lin (linqihong001@qq.com), 2026-10-21
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23527725.svg)](https://doi.org/10.5281/zenodo.23527725) — Zenodo archive, all versions: [doi:10.5281/zenodo.23527725](https://doi.org/10.5281/zenodo.23527725)
+
 | | previous best | this repository |
 |---|---|---|
 | kissing number τ₃₂ (lower bound) | 347584 — Yang et al., [arXiv:2609.35051](https://arxiv.org/abs/2609.35051), as listed in [Cohn's table](https://cohn.mit.edu/kissing-numbers/) | **352192** (+4608) |
@@ -79,7 +81,7 @@ Finding the support family is a maximum independent set problem in the graph on 
 
 ## Citation
 
-See `CITATION.cff`. The Zenodo DOI of each release is shown on the repository page once archived.
+Please cite the Zenodo archive: Qihong Lin, *A kissing configuration of 352192 points in R^32 and A(32,8,8) ≥ 1712: explicit certificates*, doi:[10.5281/zenodo.23527725](https://doi.org/10.5281/zenodo.23527725). See also `CITATION.cff`.
 
 ## License
 
