@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these certificates, please cite them as below."
+type: dataset
+title: "A kissing configuration of 352192 points in R^32 and A(32,8,8) >= 1712: explicit certificates"
+authors:
+  - family-names: Lin
+    given-names: Qihong
+    email: linqihong001@qq.com
+version: 1.0.0
+date-released: 2026-10-21
+license: CC-BY-4.0
+repository-code: "https://github.com/QH-Lin/kissing-number-32"
+keywords:
+  - kissing number
+  - sphere packing
+  - constant-weight codes
+  - lower bounds
+  - dimension 32
