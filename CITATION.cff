@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use these certificates, please cite them as below."
 type: dataset
-title: "A kissing configuration of 352192 points in R^32 and A(32,8,8) >= 1712: explicit certificates"
+title: "A kissing configuration of 352320 points in R^32 and A(32,8,8) >= 1713: explicit certificates"
 authors:
   - family-names: Lin
     given-names: Qihong
     email: linqihong001@qq.com
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.23527725
-date-released: 2026-10-21
+date-released: 2026-10-22
 license: CC-BY-4.0
 repository-code: "https://github.com/QH-Lin/kissing-number-32"
 keywords:

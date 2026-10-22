@@ -1,11 +1,11 @@
 {
-  "title": "A kissing configuration of 352192 points in R^32 and A(32,8,8) >= 1712: explicit certificates",
+  "title": "A kissing configuration of 352320 points in R^32 and A(32,8,8) >= 1713: explicit certificates",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
   "creators": [
     {"name": "Lin, Qihong"}
   ],
-  "description": "<p>Explicit, independently checkable certificate for the new lower bound &tau;<sub>32</sub> &ge; 352192 on the kissing number in dimension 32 (previous best 347584, arXiv:2609.35051), obtained from a new binary constant-weight code showing A(32,8,8) &ge; 1712 (previous best 1676).</p><p>The configuration is the Edel&ndash;Rains&ndash;Sloane three-layer construction: 2<sup>17</sup> vectors from the Cheng&ndash;Sloane [32,17,8] code, 128 &times; 1712 even-sign (&plusmn;2)<sup>8</sup> vectors on the 1712 supports, and 1984 vectors (&plusmn;4,&plusmn;4,0<sup>30</sup>). The archive contains the 1712 supports, the generator matrix, and verification programs; a brute-force check of all 6.20&times;10<sup>10</sup> pairs gives maximum inner product 16 at squared norm 32.</p>",
+  "description": "<p>Explicit, independently checkable certificate for the new lower bound &tau;<sub>32</sub> &ge; 352320 on the kissing number in dimension 32 (previous best 347584, arXiv:2609.35051), obtained from a new binary constant-weight code showing A(32,8,8) &ge; 1713 (previous best 1676).</p><p>The configuration is the Edel&ndash;Rains&ndash;Sloane three-layer construction: 2<sup>17</sup> vectors from the Cheng&ndash;Sloane [32,17,8] code, 128 &times; 1713 even-sign (&plusmn;2)<sup>8</sup> vectors on the 1713 supports, and 1984 vectors (&plusmn;4,&plusmn;4,0<sup>30</sup>). The archive contains the 1713 supports, the generator matrix, and verification programs; a brute-force check of all 6.21&times;10<sup>10</sup> pairs gives maximum inner product 16 at squared norm 32.</p>",
   "keywords": ["kissing number", "sphere packing", "constant-weight codes", "lower bounds", "dimension 32"]
 }
